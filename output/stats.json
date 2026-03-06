@@ -1,0 +1,18 @@
+{
+  "scrambled": {
+    "awal": 60,
+    "duplikat": 33,
+    "ditolak_QC": 25,
+    "bersih": 2,
+    "augmentasi": 98,
+    "total_akhir": 100
+  },
+  "solved": {
+    "awal": 60,
+    "duplikat": 30,
+    "ditolak_QC": 4,
+    "bersih": 26,
+    "augmentasi": 74,
+    "total_akhir": 100
+  }
+}
